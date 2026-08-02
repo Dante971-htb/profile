@@ -13,6 +13,13 @@ if (navToggle && navLinks) navLinks.querySelectorAll('a').forEach((link) => {
   });
 });
 
+if (navToggle && navLinks) document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !navLinks.classList.contains('open')) return;
+  navLinks.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.focus();
+});
+
 /* ===== EVIDENCE BLOG SECTION START =====
    Carousel behaviour for #evidence-blog. Builds one dot per .blog-card found inside
    #blogTrack, wires the prev/next arrows, and keeps the active dot in sync while

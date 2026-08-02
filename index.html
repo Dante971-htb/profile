@@ -7,20 +7,21 @@
 <meta name="description" content="Mark Lambert — SOC Analyst specialising in Microsoft Sentinel, threat hunting and incident investigation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20260802-v2">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20260802-v3">
 </head>
 <body>
 
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="bg-grid" aria-hidden="true"></div>
 
 <header class="site-header">
   <nav class="nav container">
-    <a class="brand" href="#top">
+    <a class="brand" href="#main-content">
       <span class="brand-mark">ML</span>
       <span class="brand-text">Mark Lambert</span>
     </a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="primaryNavigation">
       <li><a href="#profile">Profile</a></li>
       <li><a href="#experience">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -30,13 +31,13 @@
       <!-- EVIDENCE BLOG SECTION END -->
       <li><a href="#evidence" class="cta-link">Evidence Repo</a></li>
     </ul>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="primaryNavigation" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </nav>
 </header>
 
-<main id="top">
+<main id="main-content">
 
   <!-- HERO -->
   <section class="hero">
@@ -50,8 +51,8 @@
         actionable detections, investigate the resulting incidents and document the complete analyst journey.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/Dante971-htb/socEvidence/raw/main/PDF-Portfolios/General/Mark-Lambert-MASTER-SOC-Analyst-CV.pdf" target="_blank" rel="noopener noreferrer">
-          Download CV
+        <a class="btn btn-primary" href="assets/pdfs/Mark%20Lambert%20-%20SOC%20Analyst%20CV.pdf?v=20260802-v3" download>
+          Download SOC Analyst CV
         </a>
         <a class="btn btn-secondary" href="https://github.com/Dante971-htb/socEvidence/" target="_blank" rel="noopener noreferrer">
           View Evidence on GitHub
@@ -196,7 +197,7 @@
           </ul>
           <div class="tech-row"><span>Microsoft Sentinel</span><span>Defender XDR</span><span>KQL</span><span>Azure Arc</span><span>Nginx</span></div>
           <div class="project-actions">
-            <a class="project-action project-action-primary" href="assets/pdfs/Enterprise-Web-Application-Detection-and-Response.pdf?v=2" target="_blank" rel="noopener">View Case Study PDF</a>
+            <a class="project-action project-action-primary" href="assets/pdfs/Enterprise-Web-Application-Detection-and-Response.pdf?v=20260802-v3" target="_blank" rel="noopener">View Case Study PDF</a>
             <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Web-Application-Detection-and-Response" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
           </div>
         </article>
@@ -212,7 +213,7 @@
           </ul>
           <div class="tech-row"><span>Sentinel</span><span>Logic Apps</span><span>Active Directory</span><span>Azure</span></div>
           <div class="project-actions">
-            <a class="project-action project-action-primary" href="assets/pdfs/Enterprise-Hybrid-SOC-Detection-and-Automation.pdf?v=2" target="_blank" rel="noopener">View Case Study PDF</a>
+            <a class="project-action project-action-primary" href="assets/pdfs/Enterprise-Hybrid-SOC-Detection-and-Automation.pdf?v=20260802-v3" target="_blank" rel="noopener">View Case Study PDF</a>
             <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Hybrid-SOC-Detection-and-Automation" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
             <a class="project-action project-action-tertiary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Hybrid-SOC-Detection-and-Automation/Screenshots" target="_blank" rel="noopener noreferrer">Browse Supporting Evidence</a>
           </div>
@@ -229,7 +230,7 @@
           </ul>
           <div class="tech-row"><span>KQL</span><span>MITRE ATT&amp;CK</span><span>Threat Intelligence</span></div>
           <div class="project-actions">
-            <a class="project-action project-action-primary" href="assets/pdfs/IOC-Threat-Hunting-and-Detection-Engineering.pdf?v=2" target="_blank" rel="noopener">View Case Study PDF</a>
+            <a class="project-action project-action-primary" href="assets/pdfs/IOC-Threat-Hunting-and-Detection-Engineering.pdf?v=20260802-v3" target="_blank" rel="noopener">View Case Study PDF</a>
             <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/07-Threat-Hunting-and-Intelligence" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
             <a class="project-action project-action-tertiary" href="https://github.com/Dante971-htb/socEvidence/tree/main/07-Threat-Hunting-and-Intelligence/IOC-Threat-Hunting-with-GitHub" target="_blank" rel="noopener noreferrer">Browse Supporting Evidence</a>
           </div>
@@ -246,7 +247,7 @@
           </ul>
           <div class="tech-row"><span>AWS</span><span>GuardDuty</span><span>CloudTrail</span><span>Incident Response</span></div>
           <div class="project-actions">
-            <a class="project-action project-action-primary" href="assets/pdfs/AWS-Credential-Compromise-Investigation.pdf?v=2" target="_blank" rel="noopener">View Investigation PDF</a>
+            <a class="project-action project-action-primary" href="assets/pdfs/AWS-Credential-Compromise-Investigation.pdf?v=20260802-v3" target="_blank" rel="noopener">View Investigation PDF</a>
             <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/AWS-Credential-Compromise-Investigation" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
             <a class="project-action project-action-tertiary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Sumo-Logic-Security-Operations/Triaging%20Insights/INSIGHT-19316" target="_blank" rel="noopener noreferrer">Browse Supporting Evidence</a>
           </div>
@@ -458,6 +459,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=20260802-v2" defer></script>
+<script src="script.js?v=20260802-v3" defer></script>
 </body>
 </html>
