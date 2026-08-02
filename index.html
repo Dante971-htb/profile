@@ -22,9 +22,8 @@
     </a>
     <ul class="nav-links">
       <li><a href="#profile">Profile</a></li>
+      <li><a href="#experience">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Security Projects</a></li>
-      <li><a href="#employment">Employment</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <!-- EVIDENCE BLOG SECTION START (nav link) -->
       <li><a href="#evidence-blog">Evidence Blog</a></li>
@@ -46,12 +45,9 @@
       <h1>Mark Lambert</h1>
       <p class="hero-role">SOC Analyst &mdash; Microsoft Sentinel &middot; Microsoft Defender XDR &middot; Detection Engineering &middot; Threat Hunting</p>
       <p class="hero-summary">
-        CompTIA CySA+ certified SOC Analyst with extensive hands-on experience designing, deploying and
-        operating Microsoft Sentinel security monitoring environments. Practical experience includes
-        detection engineering, KQL development, threat hunting, incident triage, Windows security
-        monitoring, Microsoft Defender XDR fundamentals, Azure Arc onboarding and security automation
-        using Azure Logic Apps. Experienced in simulating attacks, validating detections, investigating
-        security events and documenting findings through professional evidence portfolios.
+        CompTIA CySA+ certified analyst building end-to-end detection and response workflows across
+        Microsoft Sentinel, Defender XDR, Azure and cloud environments. I turn raw telemetry into
+        actionable detections, investigate the resulting incidents and document the complete analyst journey.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://github.com/Dante971-htb/socEvidence/blob/main/Mark_Lambert_MASTER_SOC_Analyst_CV.docx" target="_blank" rel="noopener noreferrer">
@@ -61,6 +57,17 @@
           View Evidence on GitHub
         </a>
       </div>
+      <div class="soc-overview" aria-label="Portfolio overview">
+        <div class="metric"><strong>4</strong><span>Security case studies</span></div>
+        <div class="metric"><strong>10+</strong><span>KQL detections</span></div>
+        <div class="metric"><strong>3</strong><span>SIEM platforms</span></div>
+        <div class="metric"><strong>End-to-end</strong><span>Detection to response</span></div>
+      </div>
+
+      <div class="signal-strip" aria-label="Core workflow">
+        <span>INGEST</span><i></i><span>DETECT</span><i></i><span>INVESTIGATE</span><i></i><span>RESPOND</span>
+      </div>
+
       <ul class="hero-meta">
         <li><span class="meta-label">Location</span>West Lothian, Scotland</li>
         <li><span class="meta-label">Email</span><a href="mailto:lambertbb187@gmail.com">lambertbb187@gmail.com</a></li>
@@ -168,47 +175,63 @@
   <!-- SOC EXPERIENCE -->
   <section id="experience" class="section">
     <div class="container">
-      <h2 class="section-title"><span class="tag">03</span>Professional Security Projects</h2>
-
-      <div class="experience-item">
-        <h3>Enterprise Web Application Detection &amp; Response</h3>
-        <p class="experience-subtitle">Microsoft Sentinel &amp; Microsoft Defender XDR</p>
-        <ul class="detail-list">
-          <li>Designed and deployed an enterprise-style monitoring environment using Ubuntu Server, Nginx, OWASP Juice Shop, Azure Arc and Microsoft Sentinel.</li>
-          <li>Configured custom log ingestion and Data Collection Rules for web server telemetry.</li>
-          <li>Developed KQL detections to identify directory brute forcing, SQL injection attempts and suspicious HTTP activity.</li>
-          <li>Created Microsoft Sentinel Analytics Rules mapped to MITRE ATT&amp;CK techniques.</li>
-          <li>Validated detections through controlled attack simulations from Kali Linux.</li>
-          <li>Produced professional investigation documentation and evidence portfolios.</li>
-        </ul>
+      <div class="section-heading-row">
+        <div>
+          <h2 class="section-title"><span class="tag">03</span>Selected Security Case Studies</h2>
+          <p class="section-lead">Practical projects covering telemetry onboarding, detection engineering, incident investigation and automated response.</p>
+        </div>
+        <span class="case-count">04 CASE STUDIES</span>
       </div>
 
-      <div class="experience-item">
-        <h3>Microsoft Sentinel Security Operations Centre</h3>
-        <ul class="detail-list">
-          <li>Built a Windows Active Directory security monitoring environment using Windows Server 2025, Windows 11 and Kali Linux.</li>
-          <li>Collected Windows security events through Azure Arc and Azure Monitor Agent.</li>
-          <li>Developed detections for Event IDs 4624, 4625, 4688 and 4771.</li>
-          <li>Investigated authentication failures, Kerberos activity and process creation events.</li>
-          <li>Automated incident enrichment with Azure Logic Apps integrating VirusTotal and AbuseIPDB.</li>
-        </ul>
-      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-topline"><span class="project-id">CASE 01</span><span class="project-status">Featured</span></div>
+          <h3>Enterprise Web Application Detection &amp; Response</h3>
+          <p class="project-summary">Built an end-to-end web monitoring pipeline using Nginx, OWASP Juice Shop, Azure Arc, AMA and Microsoft Sentinel, then validated detections with controlled attacks from Kali Linux.</p>
+          <div class="project-flow"><span>Kali</span><b>→</b><span>Nginx</span><b>→</b><span>Azure Arc</span><b>→</b><span>Sentinel</span><b>→</b><span>Incident</span></div>
+          <ul class="project-results">
+            <li>Custom JSON log ingestion and Data Collection Rules</li>
+            <li>KQL detections for SQL injection and directory enumeration</li>
+            <li>Analytics rules mapped to MITRE ATT&amp;CK</li>
+          </ul>
+          <div class="tech-row"><span>Microsoft Sentinel</span><span>Defender XDR</span><span>KQL</span><span>Azure Arc</span><span>Nginx</span></div>
+        </article>
 
-      <div class="experience-item">
-        <h3>Threat Hunting &amp; Detection Engineering</h3>
-        <ul class="detail-list">
-          <li>Performed IOC-based threat hunting using Microsoft Sentinel and public threat intelligence.</li>
-          <li>Developed custom KQL queries to detect malicious IP addresses, hashes and suspicious authentication activity.</li>
-          <li>Mapped detections to the MITRE ATT&amp;CK framework and documented analyst response procedures.</li>
-        </ul>
-      </div>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-id">CASE 02</span><span class="severity medium">Detection + SOAR</span></div>
+          <h3>Hybrid SOC Detection &amp; Automated Response</h3>
+          <p class="project-summary">Created a Windows domain monitoring environment and automated enrichment of Sentinel incidents through Logic Apps, Key Vault, VirusTotal and AbuseIPDB.</p>
+          <ul class="project-results">
+            <li>Windows Events 4625, 4688 and 4771</li>
+            <li>Kerberos failed-authentication analytics rule</li>
+            <li>Automated IP and file intelligence enrichment</li>
+          </ul>
+          <div class="tech-row"><span>Sentinel</span><span>Logic Apps</span><span>Active Directory</span><span>Azure</span></div>
+        </article>
 
-      <div class="experience-item">
-        <h3>AWS &amp; SIEM Investigations</h3>
-        <ul class="detail-list">
-          <li>Analysed simulated AWS security incidents involving GuardDuty alerts, suspicious API activity and credential compromise scenarios.</li>
-          <li>Produced structured SOC analyst investigation notes including severity assessment, affected entities, findings and remediation.</li>
-        </ul>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-id">CASE 03</span><span class="severity low">Threat Hunting</span></div>
+          <h3>IOC Hunting &amp; Detection Engineering</h3>
+          <p class="project-summary">Hunted malicious infrastructure across security telemetry using IP addresses, SHA-256 hashes and URLs, then converted findings into reusable KQL content.</p>
+          <ul class="project-results">
+            <li>IOC-based KQL hunting queries</li>
+            <li>MITRE ATT&amp;CK technique mapping</li>
+            <li>Documented investigation and escalation logic</li>
+          </ul>
+          <div class="tech-row"><span>KQL</span><span>MITRE ATT&amp;CK</span><span>Threat Intelligence</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline"><span class="project-id">CASE 04</span><span class="severity high">Cloud IR</span></div>
+          <h3>AWS Credential Compromise Investigation</h3>
+          <p class="project-summary">Investigated simulated cloud incidents involving phishing, suspicious API activity, GuardDuty alerts, Lambda enumeration and possible credential exfiltration.</p>
+          <ul class="project-results">
+            <li>Severity and entity assessment</li>
+            <li>CloudTrail and GuardDuty event correlation</li>
+            <li>Containment and remediation recommendations</li>
+          </ul>
+          <div class="tech-row"><span>AWS</span><span>GuardDuty</span><span>CloudTrail</span><span>Incident Response</span></div>
+        </article>
       </div>
 
       <div class="evidence-callout" id="evidence">

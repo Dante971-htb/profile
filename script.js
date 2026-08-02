@@ -80,3 +80,28 @@ if (blogTrack) {
 }
 
 /* ===== EVIDENCE BLOG SECTION END ===== */
+
+/* Portfolio V2: subtle reveal animation and active navigation state */
+const revealTargets = document.querySelectorAll('.skill-card, .project-card, .timeline-item, .cert-card, .blog-card, .evidence-callout');
+revealTargets.forEach((item) => item.classList.add('reveal'));
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+revealTargets.forEach((item) => revealObserver.observe(item));
+
+const sections = document.querySelectorAll('main section[id]');
+const sectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    document.querySelectorAll('.nav-links a').forEach((link) => {
+      link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`);
+    });
+  });
+}, { rootMargin: '-35% 0px -55% 0px' });
+sections.forEach((section) => sectionObserver.observe(section));
