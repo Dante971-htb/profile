@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20260802-2">
+<link rel="stylesheet" href="styles.css?v=20260802-v2">
 </head>
 <body>
 
@@ -187,7 +187,7 @@
         <article class="project-card project-featured">
           <div class="project-topline"><span class="project-id">CASE 01</span><span class="project-status">Featured</span></div>
           <h3>Enterprise Web Application Detection &amp; Response</h3>
-          <p class="project-summary">Built an end-to-end web monitoring pipeline using Nginx, OWASP Juice Shop, Azure Arc, AMA and Microsoft Sentinel, then validated detections with controlled attacks from Kali Linux.</p>
+          <p class="project-summary">Improves visibility for an externally facing application by turning structured web telemetry into explainable Sentinel detections and investigation-ready incidents.</p>
           <div class="project-flow"><span>Kali</span><b>→</b><span>Nginx</span><b>→</b><span>Azure Arc</span><b>→</b><span>Sentinel</span><b>→</b><span>Incident</span></div>
           <ul class="project-results">
             <li>Custom JSON log ingestion and Data Collection Rules</li>
@@ -195,20 +195,27 @@
             <li>Analytics rules mapped to MITRE ATT&amp;CK</li>
           </ul>
           <div class="tech-row"><span>Microsoft Sentinel</span><span>Defender XDR</span><span>KQL</span><span>Azure Arc</span><span>Nginx</span></div>
-          <div class="project-actions"><a href="https://github.com/Dante971-htb/socEvidence/blob/main/PDF-Portfolios/Featured-Projects/Enterprise-Web-Application-Detection-and-Response.pdf" target="_blank" rel="noopener noreferrer">View PDF evidence</a><a href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Web-Application-Detection-and-Response" target="_blank" rel="noopener noreferrer">Browse project files</a></div>
+          <div class="project-actions">
+            <a class="project-action project-action-primary" href="assets/pdfs/Enterprise-Web-Application-Detection-and-Response.pdf?v=2" target="_blank" rel="noopener">View Case Study PDF</a>
+            <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Web-Application-Detection-and-Response" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+          </div>
         </article>
 
         <article class="project-card">
           <div class="project-topline"><span class="project-id">CASE 02</span><span class="severity medium">Detection + SOAR</span></div>
-          <h3>Hybrid SOC Detection &amp; Automated Response</h3>
-          <p class="project-summary">Created a Windows domain monitoring environment and automated enrichment of Sentinel incidents through Logic Apps, Key Vault, VirusTotal and AbuseIPDB.</p>
+          <h3>Enterprise Hybrid SOC Detection and Automation</h3>
+          <p class="project-summary">Reduces analyst triage effort by combining Windows identity detections with consistent Sentinel incident enrichment and evidence-led response workflows.</p>
           <ul class="project-results">
             <li>Windows Events 4625, 4688 and 4771</li>
             <li>Kerberos failed-authentication analytics rule</li>
             <li>Automated IP and file intelligence enrichment</li>
           </ul>
           <div class="tech-row"><span>Sentinel</span><span>Logic Apps</span><span>Active Directory</span><span>Azure</span></div>
-          <div class="project-actions"><a href="https://github.com/Dante971-htb/socEvidence/blob/main/PDF-Portfolios/Featured-Projects/SOC-Incident-Detection-and-Automation-Workflow.pdf" target="_blank" rel="noopener noreferrer">View PDF evidence</a><a href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Hybrid-SOC-Detection-and-Automation" target="_blank" rel="noopener noreferrer">Browse project files</a></div>
+          <div class="project-actions">
+            <a class="project-action project-action-primary" href="assets/pdfs/Enterprise-Hybrid-SOC-Detection-and-Automation.pdf?v=2" target="_blank" rel="noopener">View Case Study PDF</a>
+            <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Hybrid-SOC-Detection-and-Automation" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+            <a class="project-action project-action-tertiary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Enterprise-Hybrid-SOC-Detection-and-Automation/Screenshots" target="_blank" rel="noopener noreferrer">Browse Supporting Evidence</a>
+          </div>
         </article>
 
         <article class="project-card">
@@ -221,20 +228,28 @@
             <li>Documented investigation and escalation logic</li>
           </ul>
           <div class="tech-row"><span>KQL</span><span>MITRE ATT&amp;CK</span><span>Threat Intelligence</span></div>
-          <div class="project-actions"><a href="https://github.com/Dante971-htb/socEvidence/blob/main/PDF-Portfolios/Threat-Hunting/Threat-Hunting.pdf" target="_blank" rel="noopener noreferrer">View PDF evidence</a><a href="https://github.com/Dante971-htb/socEvidence/tree/main/07-Threat-Hunting-and-Intelligence" target="_blank" rel="noopener noreferrer">Browse project files</a></div>
+          <div class="project-actions">
+            <a class="project-action project-action-primary" href="assets/pdfs/IOC-Threat-Hunting-and-Detection-Engineering.pdf?v=2" target="_blank" rel="noopener">View Case Study PDF</a>
+            <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/07-Threat-Hunting-and-Intelligence" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+            <a class="project-action project-action-tertiary" href="https://github.com/Dante971-htb/socEvidence/tree/main/07-Threat-Hunting-and-Intelligence/IOC-Threat-Hunting-with-GitHub" target="_blank" rel="noopener noreferrer">Browse Supporting Evidence</a>
+          </div>
         </article>
 
         <article class="project-card">
           <div class="project-topline"><span class="project-id">CASE 04</span><span class="severity high">Cloud IR</span></div>
           <h3>AWS Credential Compromise Investigation</h3>
-          <p class="project-summary">Investigated simulated cloud incidents involving phishing, suspicious API activity, GuardDuty alerts, Lambda enumeration and possible credential exfiltration.</p>
+          <p class="project-summary">Demonstrates how cross-domain alert correlation can accelerate containment decisions while keeping uncertain cloud impact clearly qualified.</p>
           <ul class="project-results">
             <li>Severity and entity assessment</li>
             <li>CloudTrail and GuardDuty event correlation</li>
             <li>Containment and remediation recommendations</li>
           </ul>
           <div class="tech-row"><span>AWS</span><span>GuardDuty</span><span>CloudTrail</span><span>Incident Response</span></div>
-          <div class="project-actions"><a href="https://github.com/Dante971-htb/socEvidence/tree/main/Sumo-Logic-Security-Operations/Triaging%20Insights" target="_blank" rel="noopener noreferrer">Browse investigation evidence</a></div>
+          <div class="project-actions">
+            <a class="project-action project-action-primary" href="assets/pdfs/AWS-Credential-Compromise-Investigation.pdf?v=2" target="_blank" rel="noopener">View Investigation PDF</a>
+            <a class="project-action project-action-secondary" href="https://github.com/Dante971-htb/socEvidence/tree/main/AWS-Credential-Compromise-Investigation" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+            <a class="project-action project-action-tertiary" href="https://github.com/Dante971-htb/socEvidence/tree/main/Sumo-Logic-Security-Operations/Triaging%20Insights/INSIGHT-19316" target="_blank" rel="noopener noreferrer">Browse Supporting Evidence</a>
+          </div>
         </article>
       </div>
 
@@ -443,6 +458,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=20260802-2" defer></script>
+<script src="script.js?v=20260802-v2" defer></script>
 </body>
 </html>
