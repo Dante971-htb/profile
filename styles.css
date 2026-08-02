@@ -790,3 +790,12 @@ ul { list-style: none; margin: 0; padding: 0; }
   .signal-strip { gap:6px; overflow:hidden; }
   .signal-strip i { width:14px; }
 }
+
+
+/* Portfolio publishing polish - 2026-08-02 */
+.bg-grid { -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 20%, transparent 75%); }
+.project-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; padding-top:18px; border-top:1px solid var(--border); }
+.project-actions a { display:inline-flex; align-items:center; min-height:38px; padding:8px 12px; border:1px solid rgba(53,208,186,.35); border-radius:7px; color:var(--accent); font-family:var(--font-mono); font-size:.78rem; transition:background .15s ease,border-color .15s ease,transform .15s ease; }
+.project-actions a:hover { background:var(--accent-soft); border-color:var(--accent); transform:translateY(-1px); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
